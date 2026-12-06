@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Khadus ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#180d30,#50245f,#a64d91);
+  color: white;
+  min-height: 100vh;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+  padding: 25px 16px 50px;
+}
+
+h1 {
+  color: #ffc5e6;
+  text-shadow: 0 0 15px #ff69bd;
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+h2 {
+  color: #ffc5e6;
+  margin: 15px 0;
+}
+
+p {
+  line-height: 1.9;
+  color: #fce5ff;
+  margin: 12px 0;
+}
+
+.card {
+  background: rgba(255,255,255,.10);
+  border: 1px solid #e6a4ed;
+  border-radius: 24px;
+  padding: 25px 18px;
+  margin: 20px 0;
+  box-shadow: 0 0 25px #e77ad744;
+  backdrop-filter: blur(10px);
+}
+
+.emoji {
+  font-size: 65px;
+  margin: 15px;
+  animation: beat 1.5s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.15); }
+}
+
+button {
+  border: 1px solid #ffc5e6;
+  background: linear-gradient(120deg,#e77ab9,#a66bea);
+  color: white;
+  border-radius: 30px;
+  padding: 13px 20px;
+  margin: 7px;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 0 12px #e77ab955;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 22px #ff9cdd;
+}
+
+.hidden {
+  display: none;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.menu button {
+  min-height: 90px;
+  font-size: 17px;
+}
+
+.panel {
+  animation: appear .7s ease;
+}
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(20px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+.letter {
+  background: #fff0fa;
+  color: #71365e;
+  border-radius: 18px;
+  padding: 22px;
+  line-height: 2;
+  text-align: left;
+}
+
+.letter p {
+  color: #71365e;
+}
+
+.small {
+  font-size: 13px;
+  color: #eec8f7;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 7s linear infinite;
+  pointer-events: none;
+  z-index: -1;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+footer {
+  margin-top: 35px;
+  color: #ffc5e6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HOME -->
+<section id="home" class="card panel">
+  <div class="emoji">🎂</div>
+  <p>HEY KHADUS!! 🙄❤️</p>
+  <h1>HAPPY BIRTHDAY!</h1>
+  <p>
+    So, Mr. Khadus...<br>
+    Someone has prepared a little surprise
+    just for you! 🎀
+  </p>
+  <button onclick="openGift()">OPEN YOUR GIFT 🎁</button>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="hidden panel">
+  <h1>For You, Khadus 💗</h1>
+  <p>Choose your surprise... ✨</p>
+
+  <div class="menu">
+    <button onclick="show('letter')">💌<br>Secret Letter</button>
+    <button onclick="show('reasons')">💗<br>Reasons</button>
+    <button onclick="show('memories')">📸<br>Our Memories</button>
+    <button onclick="show('wish')">🎂<br>Birthday Wish</button>
+    <button onclick="show('complaint')">🙄<br>One Complaint</button>
+    <button onclick="show('final')">🎁<br>Final Surprise</button>
+  </div>
+</section>
+
+<style>
+  /* Romantic Love Letter Theme */
+
+#letter {
+  background: linear-gradient(
+    145deg,
+    #35143f,
+    #642653,
+    #382052
+  );
+  border: 2px solid #ff9acb;
+  box-shadow: 0 0 30px #ff69b4aa;
+  border-radius: 28px;
+}
+
+#letter h1 {
+  color: #ffb6dc;
+  text-shadow: 0 0 15px #ff69b4;
+}
+
+/* Letter paper */
+.letter {
+  background: linear-gradient(
+    135deg,
+    #ffe1f0,
+    #f5dcff,
+    #ffdce8
+  );
+  color: #a02d70;
+  border: 2px solid #ffacd5;
+  border-radius: 22px;
+  padding: 25px;
+  box-shadow: 0 0 25px #ff9bcf88;
+  line-height: 2;
+}
+
+/* Individual paragraphs */
+.letter p {
+  background: rgba(255,255,255,0.55);
+  border-left: 3px solid #e77ab9;
+  border-radius: 12px;
+  padding: 10px;
+  margin: 14px 0;
+  color: #963b79;
+  font-size: 16px;
+}
+
+/* First paragraph */
+.letter p:nth-child(2) {
+  color: #e04491;
+}
+
+/* Second paragraph */
+.letter p:nth-child(3) {
+  color: #8546a8;
+}
+
+/* Third paragraph */
+.letter p:nth-child(4) {
+  color: #c43e83;
+}
+
+/* Fourth paragraph */
+.letter p:nth-child(5) {
+  color: #7946b5;
+}
+
+/* Last paragraph */
+.letter p:nth-child(6),
+.letter p:nth-child(7) {
+  color: #d33d8b;
+}
+
+/* Back button */
+#letter button {
+  background: linear-gradient(
+    90deg,
+    #ff78b7,
+    #b77aff
+  );
+  border: 1px solid #ffc5e6;
+  box-shadow: 0 0 18px #ff80c4;
+}
+.gallery {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 10px !important;
+    width: 90% !important;
+    max-width: 650px !important;
+    margin: 20px auto !important;
+}
+
+.photo {
+    width: 100% !important;
+    padding: 5px !important;
+    box-sizing: border-box !important;
+}
+
+.photo img {
+    width: 100% !important;
+    height: 100px !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+</style>
+
+<!-- LETTER -->
+<section id="letter" class="card hidden panel">
+  <h1>A Little Letter 💌</h1>
+  <div class="letter">
+    Dear Khadus,
+
+    <p>
+      ꧁༺ First of all, Happy Birthday! ༻꧂ ❤️
+    </p>
+    <p>
+      I don't always say everything, but I want
+      you to know that you are a special part
+      of my life.
+    </p>
+    <p>
+      Your silly jokes, your annoying behaviour
+      and even your khadus nature make our
+      conversations memorable. 😂
+    </p>
+    <p>
+      I hope you achieve everything you dream
+      of. May your life always be filled with
+      happiness, success and beautiful moments.
+    </p>
+    <p>
+      Keep smiling, keep growing and never
+      lose the person you are.
+    </p>
+    <p>
+      Lots of wishes and a little extra love! ❤️
+    </p>
+    <p>Yours, Your favourite person 💗</p>
+  </div>
+  <button onclick="back()">BACK ↩</button>
+</section>
+
+<!-- REASONS -->
+<section id="reasons" class="card hidden panel">
+  <h1>Little Things I Like 💗</h1>
+  <div class="emoji" id="reasonEmoji">🌷</div>
+  <h2 id="reasonTitle">Reason No. 1</h2>
+  <p id="reasonText">
+    Your smile makes ordinary days better.
+  </p>
+  <button onclick="nextReason()">NEXT REASON ➜</button>
+  <button onclick="back()">BACK ↩</button>
+</section>
+
+<section id="memories" class="card hidden panel">
+  <h1>Our Little Memories 📸</h1>
+  <div class="emoji">💗</div>
+  <p>Every picture has a little story...</p>
+
+  <div class="gallery">
+
+    <div class="photo">
+      <img src="1.jpg" onclick="zoom(this)">
+      <p>My favourite memory 🌷</p>
+    </div>
+
+    <div class="photo">
+      <img src="2.jpg" onclick="zoom(this)">
+      <p>That special moment 💜</p>
+    </div>
+
+    <div class="photo">
+      <img src="3.jpg" onclick="zoom(this)">
+      <p>Our little world 🫶🏻</p>
+    </div>
+
+    <div class="photo">
+      <img src="4.jpg" onclick="zoom(this)">
+      <p>Handsome Boy ✨</p>
+    </div>
+
+    <div class="photo">
+      <img src="5.jpg" onclick="zoom(this)">
+      <p>Can't forget this! ❤️</p>
+    </div>
+
+    <div class="photo">
+      <img src="6.jpg" onclick="zoom(this)">
+      <p>My COmfort place 🌸</p>
+    </div>
+
+    <div class="photo">
+      <img src="7.jpg" onclick="zoom(this)">
+      <p>A memory to keep 💌</p>
+    </div>
+
+    <div class="photo">
+      <img src="8.jpg" onclick="zoom(this)">
+      <p>Forever a special moment 💗</p>
+    </div>
+
+  </div>
+
+  <button onclick="back()">BACK ↩</button>
+</section>
+
+<!-- PHOTO ZOOM -->
+<div id="zoomBox" onclick="this.style.display='none'">
+  <span>✕</span>
+  <img id="zoomImage">
+</div>
+
+<!-- WISH -->
+<section id="wish" class="card hidden panel">
+  <div class="emoji">🎂</div>
+  <h1>Birthday Wishes!</h1>
+  <p>
+    May your days be brighter than the stars,
+    your dreams bigger than the sky,
+    and your happiness endless.
+  </p>
+  <p>
+    May this new chapter bring you
+    countless opportunities, good health,
+    success and unforgettable memories.
+  </p>
+  <h2>YOU DESERVE THE BEST! 💗</h2>
+  <button onclick="back()">BACK ↩</button>
+</section>
+
+<!-- COMPLAINT -->
+<section id="complaint" class="card hidden panel">
+  <h1>One Serious Complaint 🙄</h1>
+  <div class="emoji">😤</div>
+  <p>
+    Dear Mr. Khadus,
+  </p>
+  <p>
+    You are officially charged with:
+  </p>
+  <p>
+    1. Being too annoying 😂<br>
+    2. Acting like you know everything.<br>
+    3. Being a professional khadus.<br>
+    4. Making me laugh when I'm annoyed.
+  </p>
+  <h2>Penalty: Stay Happy Always! 😂❤️</h2>
+  <button onclick="back()">BACK ↩</button>
+</section>
+
+<!-- FINAL -->
+<section id="final" class="card hidden panel">
+  <div class="emoji">🎁</div>
+  <h1>One Last Thing...</h1>
+  <p>
+    Among all the birthday gifts you receive,
+    I hope this little surprise makes you smile.
+  </p>
+  <button onclick="reveal()">UNLOCK FINAL MESSAGE 🔐</button>
+
+  <div id="lastMessage" class="hidden">
+    <div class="emoji">💜</div>
+    <h1>HAPPY BIRTHDAY KHADUS!</h1>
+    <p>
+      Stay blessed, stay happy and keep
+      achieving amazing things.
+      <P>
+      "NA jaane kal kya hoga,zindagi humein kahan le jaayegi...
+      But me bs itna chahti hoon ki jab bhi hum peeche mudkar dekhein,
+      toh ek dusre ke saath hamari sabse pyari yaade ho. 💗"
+      </P>
+    </p>
+    <h2>YOU ARE SPECIAL! 🫶🏻</h2>
+    <h2>I LOVE YOU ❤️</h2>
+    <P>LIFETIME TUMHRE JANE KE BAAD BHI</P>
+    <p>Made with lots of love ❤️</p>
+  </div>
+
+  <button onclick="back()">BACK ↩</button>
+</section>
+
+<footer>
+  <p>Designed specially for Khadus 🎀</p>
+  <p class="small">A little website, a lot of wishes. 💗</p>
+</footer>
+
+</div>
+
+<script>
+function openGift() {
+  document.getElementById("home").classList.add("hidden");
+  document.getElementById("menu").classList.remove("hidden");
+}
+
+function show(id) {
+  document.getElementById("menu").classList.add("hidden");
+
+  document.querySelectorAll(".panel").forEach(section => {
+    section.classList.add("hidden");
+  });
+
+  document.getElementById(id).classList.remove("hidden");
+  window.scrollTo(0,0);
+}
+
+function back() {
+  document.querySelectorAll(".panel").forEach(section => {
+    section.classList.add("hidden");
+  });
+
+  document.getElementById("menu").classList.remove("hidden");
+  window.scrollTo(0,0);
+}
+
+const reasons = [
+  ["Your smile", "Your smile makes ordinary days better. 🌷"],
+  ["Your humour", "Even your silly jokes can make me laugh. 😂"],
+  ["Your nature", "You have your own unique way of being you. 💜"],
+  ["Your support", "Your little efforts mean a lot. 🫶🏻"],
+  ["Your presence", "Some people make moments special just by being there. ✨"],
+  ["Simply YOU", "Because there is only one Khadus like you! ❤️"]
+];
+
+let index = 0;
+
+function nextReason() {
+  index = (index + 1) % reasons.length;
+
+  document.getElementById("reasonTitle").innerText =
+    "Reason No. " + (index + 1);
+
+  document.getElementById("reasonText").innerText =
+    reasons[index][1];
+}
+
+function reveal() {
+  document.getElementById("lastMessage").classList.remove("hidden");
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = Math.random() > .5 ? "💗" : "✨";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
